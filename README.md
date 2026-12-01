@@ -1,31 +1,20 @@
-## Olá me chamo Victor.!!! 🐱‍💻
+<h1 align="center">Olá, eu sou o Victor 👋</h1>
 
-###
+<p align="center">
+  Desenvolvedor na <b>Inhouse Market</b> · atualmente estudando <b>Go</b> e <b>C++</b>
+</p>
 
-- 👨🏼‍💼 Desenvolvedor em Inhouse Market
-- 🥷🏼 Estudando: Go and C++
+<p align="center">
+  <a href="https://www.linkedin.com/in/victor-da-silva-soares-80a7a5174/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/victorportize/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://wa.me/5511937718856"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="mailto:victorportize@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+</p>
 
-### <div align="center">
+---
 
-  <a href="https://github.com/VictorPortize">
-</div>
+### 🛠️ Stack
 
-<div style="display: inline_block"><br>
-
-  <img align="center" alt="Victor-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-Dart" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-plain.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-Flutter" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-plain.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain.svg" style="max-width: 100%;">
-  <img align="center" alt="Victor-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-plain.svg" style="max-width: 100%;">
-
-  ##
- <div>
-    <a href = "https://www.linkedin.com/in/victor-da-silva-soares-80a7a5174/"><img src="https://img.shields.io/badge/-Linkedin-1371cf?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-    <a href="https://www.instagram.com/victorportize/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-    <a href="https://wa.me/+5511937718856" target="_blank"><img src="https://img.shields.io/badge/-Whatsapp-%3bbf0f?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
-    <a href = "mailto:victorportize@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=red" target="_blank"></a>
-   </div>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,dart,flutter,java,go,cpp&perline=10" alt="TypeScript, JavaScript, React, HTML, CSS, Dart, Flutter, Java, Go, C++">
+</p>
